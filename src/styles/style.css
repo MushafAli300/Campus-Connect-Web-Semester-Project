@@ -375,13 +375,12 @@ button {
 
 /* ========== WELCOME BANNER ========== */
 .welcome-banner {
-  height: 176px;
+  height: 180px;
   border-radius: 10px;
-  color: #fff;
+  color: #ffffff;
   padding: 26px 28px;
-  background: linear-gradient(90deg, #0a2150 0, #0a2150 38%, rgba(10, 33, 80, .2) 75%), url(assets/campus.jpg) center/cover, linear-gradient(120deg, #0a2150, #2a63c4 60%, #7fa8e6)
+  background: url("../assets/campus-banner.png") center/cover no-repeat;
 }
-
 .welcome-greeting {
   font-size: 15px
 }
@@ -394,6 +393,7 @@ button {
 .welcome-slogan {
   font-size: 15px;
   font-weight: 500
+  
 }
 
 .welcome-divider {
